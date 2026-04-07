@@ -1,0 +1,55 @@
+<svg width="148.000000" height="51.000000" viewBox="0 0 148 51" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_2624_2332_dd" x="5.496094" y="1.784180" width="18.960938" height="18.910156" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="0.666667"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<filter id="filter_2624_2333_dd" x="124.863281" y="1.752930" width="18.257812" height="18.910156" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="0.666667"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<filter id="filter_2624_2334_dd" x="0.000000" y="20.999023" width="148.000000" height="30.000000" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="1.33333"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<linearGradient id="paint_linear_2624_2334_0" x1="15.000000" y1="46.999023" x2="15.000000" y2="186.999023" gradientUnits="userSpaceOnUse">
+			<stop offset="0.045802" stop-color="#006794"/>
+			<stop offset="0.274686" stop-color="#006890"/>
+			<stop offset="0.410417" stop-color="#349195"/>
+			<stop offset="0.544362" stop-color="#A2B0A1"/>
+			<stop offset="0.689021" stop-color="#A47647"/>
+			<stop offset="0.840478" stop-color="#A0522C"/>
+			<stop offset="0.996767" stop-color="#A0522C"/>
+		</linearGradient>
+	</defs>
+	<g filter="url(#filter_2624_2332_dd)">
+		<path id="低" d="M11.04 7.86Q11.92 6.32 12.51 4.5L11 3.78Q9.96 7.06 7.95 9.56Q7.73 9.84 7.49 10.12L8.03 11.87Q8.8 11.06 9.41 10.29L9.41 18.69L11.04 18.69L11.04 7.86ZM14.24 16.12L14.24 11.15L17.43 11.15Q17.59 12.4 17.78 13.27C18.21 15.09 18.71 16.41 19.28 17.22C19.88 18.06 20.45 18.48 20.98 18.48Q21.02 18.48 21.06 18.48Q21.99 18.34 22.45 14.9L21.07 14.15C20.95 15.73 20.82 16.53 20.71 16.53C20.57 16.53 20.35 16.22 20.07 15.6Q19.62 14.74 19.23 12.63C19.15 12.24 19.08 11.75 19.03 11.15L22.07 11.15L22.07 9.57L18.9 9.57C18.82 8.49 18.78 7.34 18.77 6.12C19.82 5.86 20.73 5.6 21.51 5.35L20.6 4.02Q17.68 4.96 12.63 5.71L12.63 15.92C12.63 16.34 12.4 16.62 11.96 16.77L12.39 18.19Q14.02 17.65 15.57 17.06L15.3 15.62C15.07 15.74 14.71 15.9 14.24 16.12ZM14.24 6.98C15.18 6.83 16.15 6.66 17.16 6.47Q17.17 7.99 17.28 9.57L14.24 9.57L14.24 6.98ZM18.77 17.79Q18.02 16.47 16.79 14.9L15.65 15.71Q16.82 17.38 17.52 18.66L18.77 17.79Z" fill="#FFFFFF" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<g filter="url(#filter_2624_2333_dd)">
+		<path id="高" d="M134.94 5.03C134.85 4.72 134.72 4.29 134.54 3.75L132.67 4.06C132.81 4.32 132.96 4.64 133.12 5.03L126.86 5.03L126.86 6.56L141.12 6.56L141.12 5.03L134.94 5.03ZM138.68 7.22L129.32 7.22L129.32 10.61L138.68 10.61L138.68 7.22ZM137.09 8.47L137.09 9.36L130.92 9.36L130.92 8.47L137.09 8.47ZM136.8 17.14L137.19 18.61L138.51 18.61Q139.64 18.61 140.11 18.05Q140.46 17.65 140.46 16.95L140.46 11.25L127.53 11.25L127.53 18.66L129.12 18.66L129.12 12.69L138.87 12.69L138.87 16.61Q138.87 16.79 138.79 16.92Q138.61 17.19 138.03 17.19L136.8 17.14ZM137.31 13.33L130.71 13.33L130.71 16.79L137.31 16.79L137.31 13.33ZM135.84 14.56L135.84 15.55L132.19 15.55L132.19 14.56L135.84 14.56Z" fill="#FFFFFF" fill-opacity="1.000000" fill-rule="evenodd"/>
+	</g>
+	<g filter="url(#filter_2624_2334_dd)">
+		<rect id="矩形 362" x="4.000000" y="46.999023" rx="2.000000" width="22.000000" height="140.000000" transform="rotate(-90 4.000000 46.999023)" fill="url(#paint_linear_2624_2334_0)" fill-opacity="1.000000"/>
+	</g>
+</svg>

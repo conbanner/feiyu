@@ -1,0 +1,89 @@
+<svg width="112.000000" height="56.000000" viewBox="0 0 112 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_3040_11167_dd" x="1.000000" y="-3.000000" width="110.000000" height="61.000000" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="0" dy="0"/>
+			<feGaussianBlur stdDeviation="1"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.70196 0 0 0 0 1 0 0 0 1 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<linearGradient x1="56.000000" y1="0.000000" x2="56.000000" y2="56.000000" id="paint_linear_3040_11165_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#7CD0FF"/>
+			<stop offset="1.000000" stop-color="#002993" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="85.178001" y1="56.000000" x2="85.178001" y2="0.000000" id="paint_linear_3040_11166_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0085FF"/>
+			<stop offset="0.218977" stop-color="#00A3FF" stop-opacity="0.298039"/>
+			<stop offset="1.000000" stop-color="#00A3FF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="56.000015" y1="55.000000" x2="56.000015" y2="-0.000004" id="paint_linear_3040_11168_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#CEF0FF"/>
+			<stop offset="1.000000" stop-color="#0047FF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="48.500008" y1="55.000000" x2="48.500008" y2="-0.000004" id="paint_linear_3040_11169_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#00A3FF" stop-opacity="0.000000"/>
+			<stop offset="0.458333" stop-color="#0066FF" stop-opacity="0.298039"/>
+			<stop offset="1.000000" stop-color="#0066FF"/>
+		</linearGradient>
+		<radialGradient gradientTransform="translate(56.367 54.4955) rotate(-90) scale(6.49555 98.8107)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_3040_11170_0" gradientUnits="userSpaceOnUse">
+			<stop offset="0.038100" stop-color="#FFFFFF"/>
+			<stop offset="0.135900" stop-color="#00D5FF" stop-opacity="0.600000"/>
+			<stop offset="0.264300" stop-color="#006AFF" stop-opacity="0.498039"/>
+			<stop offset="0.456800" stop-color="#0935CC" stop-opacity="0.321569"/>
+			<stop offset="0.617200" stop-color="#100EA7" stop-opacity="0.176471"/>
+			<stop offset="0.701300" stop-color="#120099" stop-opacity="0.098039"/>
+			<stop offset="0.746000" stop-color="#100089" stop-opacity="0.082353"/>
+			<stop offset="0.833400" stop-color="#0B005F" stop-opacity="0.054902"/>
+			<stop offset="0.954000" stop-color="#03001B" stop-opacity="0.011765"/>
+			<stop offset="1.000000" stop-color="#000000" stop-opacity="0.000000"/>
+		</radialGradient>
+		<radialGradient gradientTransform="translate(56.288 1.1563) rotate(-90) scale(15.1563 77.6973)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_3040_11172_0" gradientUnits="userSpaceOnUse">
+			<stop offset="0.038100" stop-color="#FFFFFF"/>
+			<stop offset="0.135900" stop-color="#00D5FF" stop-opacity="0.600000"/>
+			<stop offset="0.264300" stop-color="#006AFF" stop-opacity="0.498039"/>
+			<stop offset="0.456800" stop-color="#0935CC" stop-opacity="0.321569"/>
+			<stop offset="0.617200" stop-color="#100EA7" stop-opacity="0.176471"/>
+			<stop offset="0.701300" stop-color="#120099" stop-opacity="0.098039"/>
+			<stop offset="0.746000" stop-color="#100089" stop-opacity="0.082353"/>
+			<stop offset="0.833400" stop-color="#0B005F" stop-opacity="0.054902"/>
+			<stop offset="0.954000" stop-color="#03001B" stop-opacity="0.011765"/>
+			<stop offset="1.000000" stop-color="#000000" stop-opacity="0.000000"/>
+		</radialGradient>
+		<linearGradient x1="56.000000" y1="0.000000" x2="56.000000" y2="56.000000" id="paint_linear_3040_11174_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#CEF0FF"/>
+			<stop offset="1.000000" stop-color="#0047FF" stop-opacity="0.000000"/>
+		</linearGradient>
+		<linearGradient x1="92.921005" y1="6.350499" x2="92.921005" y2="59.464001" id="paint_linear_3040_11175_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#00A3FF" stop-opacity="0.000000"/>
+			<stop offset="0.458333" stop-color="#0066FF" stop-opacity="0.298039"/>
+			<stop offset="1.000000" stop-color="#0066FF"/>
+		</linearGradient>
+	</defs>
+	<mask id="mask3040_11162" mask-type="alpha" maskUnits="userSpaceOnUse" x="0.000000" y="0.000000" width="112.000000" height="56.000000">
+		<path id="path" d="M84 0L28 0C12.53 0 0 12.53 0 28C0 43.46 12.53 56 28 56L84 56C99.46 56 112 43.46 112 28C112 12.53 99.46 0 84 0Z" fill="#FFFFFF" fill-opacity="1.000000" fill-rule="nonzero"/>
+	</mask>
+	<g mask="url(#mask3040_11162)">
+		<path id="path" d="M84 0L28 0C12.53 0 0 12.53 0 28C0 43.46 12.53 56 28 56L84 56C99.46 56 112 43.46 112 28C112 12.53 99.46 0 84 0Z" fill="#000000" fill-opacity="0.749020" fill-rule="nonzero"/>
+		<path id="path" d="M84 0L28 0C12.53 0 0 12.53 0 28C0 43.46 12.53 56 28 56L84 56C99.46 56 112 43.46 112 28C112 12.53 99.46 0 84 0Z" fill="url(#paint_linear_3040_11165_0)" fill-opacity="0.300000" fill-rule="nonzero"/>
+		<path id="path" d="M84 0L28 0C12.53 0 0 12.53 0 28C0 43.46 12.53 56 28 56L84 56C99.46 56 112 43.46 112 28C112 12.53 99.46 0 84 0Z" fill="url(#paint_linear_3040_11166_0)" fill-opacity="0.500000" fill-rule="nonzero"/>
+		<g filter="url(#filter_3040_11167_dd)">
+			<path id="path" d="M80.5 0.5L31.5 0.5C16.58 0.5 4.5 12.58 4.5 27.5C4.5 42.41 16.58 54.5 31.5 54.5L80.5 54.5C95.41 54.5 107.5 42.41 107.5 27.5C107.5 12.58 95.41 0.5 80.5 0.5Z" fill="#000000" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="path" d="M31.5 0.5C16.58 0.5 4.5 12.58 4.5 27.5C4.5 42.41 16.58 54.5 31.5 54.5L80.5 54.5C95.41 54.5 107.5 42.41 107.5 27.5C107.5 12.58 95.41 0.5 80.5 0.5L31.5 0.5Z" stroke="url(#paint_linear_3040_11168_0)" stroke-opacity="1.000000" stroke-width="1.000000"/>
+			<path id="path" d="M80.5 0.5L31.5 0.5C16.58 0.5 4.5 12.58 4.5 27.5C4.5 42.41 16.58 54.5 31.5 54.5L80.5 54.5C95.41 54.5 107.5 42.41 107.5 27.5C107.5 12.58 95.41 0.5 80.5 0.5Z" fill="#000000" fill-opacity="0" fill-rule="nonzero"/>
+			<path id="path" d="M31.5 0.5C16.58 0.5 4.5 12.58 4.5 27.5C4.5 42.41 16.58 54.5 31.5 54.5L80.5 54.5C95.41 54.5 107.5 42.41 107.5 27.5C107.5 12.58 95.41 0.5 80.5 0.5L31.5 0.5Z" stroke="url(#paint_linear_3040_11169_0)" stroke-opacity="1.000000" stroke-width="1.000000"/>
+		</g>
+		<path id="path" d="M-61 48L173 48L173 63L-61 63L-61 48Z" fill="url(#paint_radial_3040_11170_0)" fill-opacity="1.000000" fill-rule="nonzero"/>
+		<path id="path" d="M-36 -14L148 -14L148 21L-36 21L-36 -14Z" fill="url(#paint_radial_3040_11172_0)" fill-opacity="1.000000" fill-rule="nonzero"/>
+		<path id="path" d="M25.16 19.19L35.16 19.19L35.16 21.15L31.3 21.15C31.22 21.75 31.12 22.3 31 22.79L34.62 22.79L34.62 32.54L32.66 32.54L32.66 24.63L27.64 24.63L27.64 32.54L25.67 32.54L25.67 22.79L28.98 22.79C29.06 22.45 29.15 21.9 29.26 21.15L25.16 21.15L25.16 19.19ZM31.87 32.39C33.26 33.5 34.43 34.58 35.37 35.61L33.92 37.08C33.08 35.98 31.95 34.85 30.53 33.69L31.87 32.39ZM29.1 25.58L31.1 25.58L31.1 29.1C31.01 31.25 30.52 32.98 29.62 34.27C28.71 35.49 27.28 36.41 25.32 37.06L24.17 35.27C26.06 34.65 27.33 33.88 28.01 32.98C28.66 31.98 29.01 30.68 29.1 29.1L29.1 25.58ZM19.24 21.83C19.66 22.23 20.1 22.68 20.53 23.17C21.03 22.63 21.53 21.94 22.06 21.11L17.35 21.11L17.35 19.19L24.28 19.19L24.28 20.81C23.5 22.25 22.65 23.49 21.72 24.52L22.44 25.39L24.82 25.39L24.82 26.65C24.5 28.24 24.13 29.46 23.72 30.31L22.01 29.65C22.32 29.03 22.61 28.25 22.87 27.31L21.44 27.31L21.44 35.08C21.44 36.34 20.85 36.98 19.67 36.98L17.72 36.98L17.28 35.1C17.87 35.17 18.44 35.21 18.98 35.21C19.3 35.21 19.46 35 19.46 34.58L19.46 27.31L16.8 27.31L16.8 25.39L20.17 25.39C19.51 24.63 18.69 23.77 17.72 22.79L19.24 21.83ZM37.44 19.27L39.62 19.27L39.62 18.52L41.33 18.52L41.33 19.27L43 19.27L43 18.52L44.72 18.52L44.72 19.27L46.96 19.27L46.96 20.75L44.72 20.75L44.72 21.46L43 21.46L43 20.75L41.33 20.75L41.33 21.46L40.24 21.46L40.16 21.75L46.4 21.75L46.4 22.5C47.41 21.47 48.1 20.11 48.46 18.43L50.33 18.75L50.12 19.58L54.58 19.58L54.58 21.25L53.5 21.25C53.24 22.41 52.8 23.41 52.17 24.25C52.96 24.69 53.9 25.08 55 25.39L54.06 27.04C52.82 26.62 51.75 26.12 50.85 25.54C49.95 26.2 48.81 26.69 47.44 27.02L46.67 25.33C47.76 25.11 48.66 24.77 49.4 24.33C48.97 23.88 48.64 23.44 48.42 23.02C48.12 23.37 47.78 23.73 47.37 24.1L46.37 22.83C46.33 24.62 46.17 25.75 45.9 26.21C45.8 26.35 45.72 26.45 45.64 26.52L46.58 26.37C46.8 26.87 46.97 27.24 47.08 27.5L54.69 27.5L54.69 28.96L37.32 28.96L37.32 27.5L45.06 27.5C44.95 27.27 44.84 27.09 44.74 26.96C44.6 26.98 44.39 27.01 44.1 27.04L43.28 27.04L43.14 26.58L38.9 26.58L38.9 24.23C38.56 24.63 38.24 24.96 37.94 25.21L36.83 23.85C37.67 23.17 38.26 22.25 38.58 21.08L39.62 21.25L39.62 20.75L37.44 20.75L37.44 19.27ZM43.33 25.73L43.72 25.73C44.05 25.69 44.26 25.53 44.35 25.23C44.42 24.94 44.47 24.23 44.5 23.1L39.62 23.1L39.3 23.67L43.33 23.67L43.33 25.73ZM41.82 25.56L41.82 24.71L40.42 24.71L40.42 25.56L41.82 25.56ZM49.48 21.25L49.4 21.41C49.65 22.08 50.08 22.69 50.69 23.23C51.19 22.63 51.53 21.98 51.74 21.25L49.48 21.25ZM39.74 29.56L52.44 29.56L52.44 30.73L39.74 30.73L39.74 29.56ZM39.74 31.35L52.44 31.35L52.44 32.54L39.74 32.54L39.74 31.35ZM53.19 33.23L53.19 37.23L51.17 37.23L51.17 36.71L41.06 36.71L41.06 37.23L39.01 37.23L39.01 33.23L53.19 33.23ZM41.06 35.39L51.17 35.39L51.17 34.56L41.06 34.56L41.06 35.39ZM58.76 26.79C58.35 27.34 57.85 27.96 57.26 28.63L56.56 26.39C58.38 24.09 59.73 21.41 60.6 18.35L62.56 19.27C62.12 20.75 61.53 22.18 60.82 23.56L60.82 37.11L58.76 37.11L58.76 26.79ZM62.1 20.89L67.83 20.89C67.61 20.32 67.33 19.71 67 19.06L69 18.52C69.4 19.37 69.69 20.16 69.9 20.89L75.28 20.89L75.28 22.85L62.1 22.85L62.1 20.89ZM63.9 23.91L73.6 23.91L73.6 25.77L63.9 25.77L63.9 23.91ZM63.9 26.73L73.6 26.73L73.6 28.61L63.9 28.61L63.9 26.73ZM74.03 29.71L74.03 37.08L72.01 37.08L72.01 36.08L65.48 36.08L65.48 37.08L63.44 37.08L63.44 29.71L74.03 29.71ZM65.48 34.1L72.01 34.1L72.01 31.65L65.48 31.65L65.48 34.1ZM79.82 19.11L92.17 19.11L92.17 25.02L79.82 25.02L79.82 19.11ZM90.06 23.15L90.06 21L81.94 21L81.94 23.15L90.06 23.15ZM81.19 28.19L76.85 28.19L76.85 26.17L95.12 26.17L95.12 28.19L83.32 28.19L82.78 29.93L92.44 29.93C92.28 33.39 91.94 35.43 91.44 36.06C90.92 36.68 89.92 37 88.46 37C87.52 37 86.64 36.94 85.82 36.83L85.14 34.93C86.28 35.04 87.24 35.1 88 35.1C88.96 35.1 89.56 34.91 89.82 34.54C90.04 34.15 90.2 33.24 90.3 31.81L80.28 31.81L81.19 28.19Z" fill="#FFFFFF" fill-opacity="1.000000" fill-rule="nonzero"/>
+	</g>
+	<path id="path" d="M84 0.5L28 0.5C12.81 0.5 0.5 12.81 0.5 28C0.5 43.18 12.81 55.5 28 55.5L84 55.5C99.18 55.5 111.5 43.18 111.5 28C111.5 12.81 99.18 0.5 84 0.5Z" fill="#000000" fill-opacity="0" fill-rule="nonzero"/>
+	<path id="path" d="M28 0.5C12.81 0.5 0.5 12.81 0.5 28C0.5 43.18 12.81 55.5 28 55.5L84 55.5C99.18 55.5 111.5 43.18 111.5 28C111.5 12.81 99.18 0.5 84 0.5L28 0.5Z" stroke="url(#paint_linear_3040_11174_0)" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<path id="path" d="M84 0.5L28 0.5C12.81 0.5 0.5 12.81 0.5 28C0.5 43.18 12.81 55.5 28 55.5L84 55.5C99.18 55.5 111.5 43.18 111.5 28C111.5 12.81 99.18 0.5 84 0.5Z" fill="#000000" fill-opacity="0" fill-rule="nonzero"/>
+	<path id="path" d="M28 0.5C12.81 0.5 0.5 12.81 0.5 28C0.5 43.18 12.81 55.5 28 55.5L84 55.5C99.18 55.5 111.5 43.18 111.5 28C111.5 12.81 99.18 0.5 84 0.5L28 0.5Z" stroke="url(#paint_linear_3040_11175_0)" stroke-opacity="1.000000" stroke-width="1.000000"/>
+</svg>

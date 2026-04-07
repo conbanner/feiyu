@@ -1,0 +1,27 @@
+<svg width="27.000000" height="20.000000" viewBox="0 0 27 20" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<linearGradient x1="12.915499" y1="5.649806" x2="12.915499" y2="19.670708" id="paint_linear_3040_16865_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0057FF"/>
+			<stop offset="1.000000" stop-color="#00C2FF"/>
+		</linearGradient>
+		<linearGradient x1="12.915497" y1="0.053146" x2="12.915497" y2="14.074042" id="paint_linear_3040_16868_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0057FF"/>
+			<stop offset="1.000000" stop-color="#00C2FF"/>
+		</linearGradient>
+		<linearGradient x1="12.915497" y1="0.053146" x2="12.915497" y2="14.074042" id="paint_linear_3040_16869_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#0057FF"/>
+			<stop offset="1.000000" stop-color="#00C2FF"/>
+		</linearGradient>
+		<linearGradient x1="12.775375" y1="0.025349" x2="12.775375" y2="9.960049" id="paint_linear_3040_16870_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#D7ECFF"/>
+			<stop offset="1.000000" stop-color="#5AB0FF"/>
+		</linearGradient>
+	</defs>
+	<path id="path" d="M14.69 5.97C13.71 5.46 12.12 5.46 11.14 5.97L0.54 11.47C-0.44 11.98 -0.44 12.81 0.54 13.32L11.14 18.82C12.12 19.33 13.71 19.33 14.69 18.82L25.28 13.32C26.26 12.81 26.26 11.98 25.28 11.47L14.69 5.97Z" fill="url(#paint_linear_3040_16865_0)" fill-opacity="0.500000" fill-rule="nonzero"/>
+	<path id="path" d="M14.69 0.38C13.71 -0.13 12.12 -0.13 11.14 0.38L0.54 5.88C-0.44 6.39 -0.44 7.21 0.54 7.72L11.14 13.22C12.12 13.73 13.71 13.73 14.69 13.22L25.28 7.72C26.26 7.21 26.26 6.39 25.28 5.88L14.69 0.38Z" fill="url(#paint_linear_3040_16868_0)" fill-opacity="0.720000" fill-rule="nonzero"/>
+	<path id="path" d="M14.69 0.38C13.71 -0.13 12.12 -0.13 11.14 0.38L0.54 5.88C-0.44 6.39 -0.44 7.21 0.54 7.72L11.14 13.22C12.12 13.73 13.71 13.73 14.69 13.22L25.28 7.72C26.26 7.21 26.26 6.39 25.28 5.88L14.69 0.38Z" fill="url(#paint_linear_3040_16869_0)" fill-opacity="0.720000" fill-rule="nonzero"/>
+	<path id="path" d="M14.55 0.38C13.57 -0.13 11.98 -0.13 11 0.38L0.14 6.01C0.03 6.07 0.17 6.16 0.3 6.12L10.72 2.59C11.96 2.17 13.58 2.17 14.82 2.59L25.25 6.12C25.37 6.16 25.51 6.07 25.4 6.01L14.55 0.38Z" fill="url(#paint_linear_3040_16870_0)" fill-opacity="1.000000" fill-rule="nonzero"/>
+</svg>

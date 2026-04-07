@@ -1,0 +1,12 @@
+<svg width="32.421875" height="32.421875" viewBox="0 0 32.4219 32.4219" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<path id="path" d="M16.2109 0C7.25781 0 0 7.25781 0 16.2109C0 25.1641 7.25781 32.4219 16.2109 32.4219C25.1641 32.4219 32.4219 25.1641 32.4219 16.2109C32.4219 7.25781 25.1641 0 16.2109 0ZM23.4082 15.8438L12.5156 26.7383C11.6992 27.5508 10.373 26.5859 10.9004 25.5586L14.877 17.8086L9.8457 18.3555C8.89648 18.4609 8.3457 17.3125 9.02148 16.6367L19.9141 5.74219C20.7305 4.92578 22.0566 5.89453 21.5293 6.91797L17.5527 14.668L22.584 14.1211C23.5332 14.0195 24.084 15.168 23.4082 15.8438Z" fill-rule="evenodd" fill="url(#paint_linear_158_477_0)"/>
+	<defs>
+		<linearGradient id="paint_linear_158_477_0" x1="16.210938" y1="0.000000" x2="16.210938" y2="32.421875" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#15F7FF"/>
+			<stop offset="1.000000" stop-color="#FFFFFF"/>
+		</linearGradient>
+	</defs>
+</svg>

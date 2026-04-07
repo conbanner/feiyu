@@ -1,0 +1,24 @@
+<svg viewBox="0 0 28.5 30.3" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28.5" height="30.3000183" fill="none">
+	<defs>
+		<g id="pixso_custom_effect_3">
+			<effect x="0" y="4" visibility="visible" fill="rgb(0,0,0)" fill-opacity="0.250980407" effectType="dropShadow" stdDeviation="4" radius="0" />
+		</g>
+		<filter id="filter_3" width="28.5" height="30.3000183" x="0" y="0" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_3)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feColorMatrix result="hardAlpha" in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0 " />
+			<feOffset dx="0" dy="4" />
+			<feGaussianBlur stdDeviation="1.33333337" />
+			<feComposite k2="-1" k3="1" in2="hardAlpha" operator="out" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25098 0 " />
+			<feBlend result="effect_dropShadow_1" in2="BackgroundImageFix" mode="normal" />
+			<feBlend result="shape" in="SourceGraphic" in2="effect_dropShadow_1" mode="normal" />
+		</filter>
+	</defs>
+	<g filter="url(#filter_3)">
+		<rect id="bulk" width="24" height="24" x="2.25" y="0" />
+	</g>
+	<g id="cloud-wind">
+		<path id="vector" d="M20.675 4.57436C21.5174 5.77222 21.8594 7.27337 21.4152 8.92861C23.3293 9.29625 24.4498 10.9228 24.4983 12.5613C24.5254 13.4741 24.2234 14.41 23.5367 15.144C22.8467 15.8813 21.8185 16.3623 20.4858 16.4601L20.459 16.4621L17.9752 16.4576C18.8793 16.0052 19.5 15.0746 19.5 14C19.5 12.47 18.2487 11.25 16.7325 11.25C15.2051 11.25 13.965 12.4811 13.965 14C13.965 14.4142 14.3008 14.75 14.715 14.75C15.1292 14.75 15.465 14.4142 15.465 14C15.465 13.3182 16.0249 12.75 16.7325 12.75C17.4363 12.75 18 13.3144 18 14C18 14.6818 17.4401 15.25 16.7325 15.25L11.75 15.25C11.3358 15.25 11 15.5858 11 16C11 16.1667 11.0544 16.3207 11.1464 16.4453L9.63962 16.4426L9.61968 16.4414C6.08248 16.2373 4.12642 14.0679 4.00587 11.6427C3.89116 9.33521 5.4626 7.03806 8.40056 6.38322C8.985 4.40306 10.1993 3.08419 11.6895 2.36388C13.2368 1.61591 15.0305 1.53617 16.6425 1.94283C18.2516 2.34879 19.7489 3.25737 20.675 4.57436Z" fill="rgb(108,167,252)" fill-rule="evenodd" />
+		<path id="vector" d="M5.80939 2.67826C5.80939 1.19896 7.01718 0 8.50469 0C9.98135 0 11.2 1.1882 11.2 2.67826C11.2 4.15756 9.99221 5.35652 8.50469 5.35652L0.730435 5.35652C0.327027 5.35652 0 5.02949 0 4.62609C0 4.22268 0.327027 3.89565 0.730435 3.89565L8.50469 3.89565C9.19387 3.89565 9.73913 3.34229 9.73913 2.67826C9.73913 2.01051 9.19012 1.46087 8.50469 1.46087C7.81552 1.46087 7.27026 2.01423 7.27026 2.67826C7.27026 3.08167 6.94323 3.4087 6.53982 3.4087C6.13641 3.4087 5.80939 3.08167 5.80939 2.67826Z" fill="rgb(108,167,252)" fill-rule="evenodd" transform="matrix(1,0,0,-1,6.14844,22.3)" />
+	</g>
+</svg>
