@@ -1,0 +1,47 @@
+<div>
+    <div class="infoview">
+        <table class="mars-table">
+          <tr>
+            <td>方式</td>
+            <td colspan="2">
+              <select id="queryType" class="selectpicker form-control">
+                <option value="1" selected="selected">步行路线查询</option>
+                <!-- <option value="2">骑行路线查询</option> -->
+                <option value="3">驾车路线查询</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>起点</td>
+            <td>
+              <input id="startIpt" type="text" value="" class="form-control" style="width: 200px" />
+            </td>
+            <td>
+              <input type="button" class="btn btn-primary" value="选点" id="startPoint" />
+            </td>
+          </tr>
+          <tr>
+            <td>终点：</td>
+            <td>
+              <input id="endIpt" type="text" value="" class="form-control" style="width: 200px" />
+            </td>
+            <td>
+              <input type="button" class="btn btn-primary" value="选点" id="endPoint" />
+            </td>
+          </tr>
+          <tr>
+            <td></td>
+            <td colspan="3">
+              <input type="button" class="btn btn-primary" value="开始分析" id="FX" />
+              <input type="button" class="btn btn-primary" value="清除" id="clear" />
+            </td>
+          </tr>
+        </table>
+      </div>
+  
+      <div class="infoview result" style="top: 190px; display: none; word-break: break-all; width: 390px">
+        总距离：<span id="allDiatance" style="color: #cad1d1"></span><br />
+        预计时间：<span id="useTime" style="color: #cad1d1"></span><br />
+        导航：<span id="dh" style="color: #cad1d1"></span><br />
+      </div>
+</div>

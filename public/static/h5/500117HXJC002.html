@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>合川区清平镇杨柳坝街</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 110px;
+      background: linear-gradient(135deg, #6e8efb, #a777e3);
+    }
+    .main{
+      display: flex;
+      flex-direction: row;
+      width: 1380px;
+      height:110px;
+    }
+
+    .container {
+      text-align: center;
+      background: #2c557c;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      width: 260px;
+    }
+    .container1 {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: stretch;
+      text-align: center;
+      background: #2c557c;
+      border-radius: 20px;
+      padding: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      width: 1120px;
+      margin-left: 20px;
+    }
+    .weather {
+      font-size: 24px;
+      color: #e7f1e1;
+      margin-bottom: 30px;
+      font-weight: 600;
+      padding: 20px;
+    }
+    .date, .time {
+      margin: 5px 0;
+    }
+    .date {
+      font-size: 21px;
+      color: #e7f1e1;
+      font-weight: 500;
+    }
+
+    .time {
+      font-size: 21px;
+      color: #e7f1e1;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .status {
+      text-align: center;
+      margin: 20px 0;
+      min-height: 30px;
+    }
+
+    .status-message {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 12px 20px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: center;
+      font-weight: 500;
+    }
+
+    .loading {
+      color: #FF9800;
+    }
+
+    .error {
+      color: #f44336;
+      background: rgba(255, 235, 235, 0.9) !important;
+    }
+
+    .success {
+      color: #4CAF50;
+    }
+    .hide {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+<div class="main">
+
+  <div class="status">
+    <div id="statusMessage" class="status-message">点击"获取用户数据"按钮开始</div>
+  </div>
+
+  <div class="container">
+    <div class="datetime-card">
+      <div class="date" id="dateDisplay">2023年11月15日 星期三</div>
+      <div class="time" id="timeDisplay">14:30</div>
+    </div>
+</div>
+
+  <div class="container1">
+    <div class="weather">温度:<span id="dataTemperature"></span></div>
+    <div class="weather">湿度:<span id="dataHumidity"></span></div>
+    <div class="weather">风速:<span id="dataWindspeed"></span></div>
+    <div class="weather">风向:<span id="dataWindirect"></span></div>
+    <div class="weather">降雨量:<span id="dayRain"></span></div>
+    <div class="weather">气压:<span id="dataPressure"></span></div>
+  </div>
+<script>
+// 获取气象数据
+  async function fetchData() {
+    updateStatus('正在请求数据...', 'loading');
+    const API_URL = 'http://58.144.147.215:90/wxapi/fgfws-factor-module/intelligentTerminal/getWeather?id=';
+    const station_id = '500117HXJC002'
+    try {
+      const response = await fetch(API_URL+station_id);
+
+      if (!response.ok) {
+        throw new Error(`HTTP错误! 状态: ${response.status}`);
+      }
+      const data = await response.json();
+      // 获取result对象中的具体数据
+      const result = data.result;
+        if (result === null || result === undefined || result.length === 0){
+        updateStatus(`获取合川区清平镇杨柳坝街天气数据失败`, 'error');
+        return
+      }
+      console.log(`成功获取到合川区清平镇杨柳坝街天气数据 ${JSON.stringify(result)}`);
+      updateStatus(`成功获取到天气数据 ${JSON.stringify(result)}`, 'success');
+      updateStatus('隐藏','hide');
+      updateShow('dataTemperature', result.dataTemperature+'℃');
+      updateShow('dataHumidity', result.dataHumidity+'%');
+      updateShow('dataWindspeed', result.dataWindspeed+'米/秒');
+      updateShow('dataWindirect', result.dataWindirect+'');
+      updateShow('dayRain', result.dayRain+'mm');
+      updateShow('dataPressure', result.dataPressure+'hpa');
+
+    } catch (error) {
+      updateStatus(`错误: ${error.message}`, 'error');
+      console.error('请求错误:', error);
+    }
+  }
+  function updateDateTime() {
+    const now = new Date();
+    // 获取日期元素并更新
+    const dateElement = document.getElementById('dateDisplay');
+    const year = now.getFullYear();
+    const month = (now.getMonth() + 1).toString().padStart(2, '0');
+    const day = now.getDate().toString().padStart(2, '0');
+    // 格式化日期显示
+    dateElement.textContent = `${year}年${month}月${day}日`;
+    // 获取时间元素并更新
+    const timeElement = document.getElementById('timeDisplay');
+    const hours = now.getHours().toString().padStart(2, '0');
+    const minutes = now.getMinutes().toString().padStart(2, '0');
+    // 格式化时间显示
+    timeElement.textContent = `${hours}:${minutes}`;
+  }
+  function updateShow(item,value){
+    // 获取日期元素并更新
+    const dateElement = document.getElementById(item);
+    // 格式化日期显示
+    dateElement.textContent = value;
+  }
+  
+  // 更新状态信息
+  function updateStatus(message, type = '') {
+    const statusMessage = document.getElementById('statusMessage');
+    statusMessage.textContent = message;
+    statusMessage.className = 'status-message ' + type;
+  }
+
+  // 初始更新
+  updateDateTime();
+  fetchData();
+
+  // 每分钟更新一次时间
+  setInterval(updateDateTime, 60*1000);
+  setInterval(fetchData, 60*60*1000); //一个小时更新一次
+</script>
+</body>
+</html>

@@ -1,0 +1,424 @@
+{
+  "map3d": {
+    "scene": {
+      "center": {
+        "lat": 30.219054,
+        "lng": 107.966091,
+        "alt": 1050412.4,
+        "heading": 360,
+        "pitch": -90
+      },
+      "orderIndependentTranslucency": false,
+      "backgroundImage": "url(http://mars3d.cn/img/tietu/backGroundImg.jpg)",
+      "scene3DOnly": false,
+      "shadows": false,
+      "removeDblClick": true,
+      "sceneMode": 3,
+      "showSun": false,
+      "showMoon": false,
+      "showSkyBox": false,
+      "showSkyAtmosphere": false,
+      "fog": false,
+      "fxaa": false,
+      "requestRenderMode": true,
+      "globe": {
+        "depthTestAgainstTerrain": false,
+        "baseColor": "#0C263B",
+        "showGroundAtmosphere": false,
+        "enableLighting": false
+      },
+      "cameraController": {
+        "zoomFactor": 3.0,
+        "enableRotate": true,
+        "enableTranslate": true,
+        "enableTilt": true,
+        "enableZoom": true,
+        "enableCollisionDetection": true,
+        "minimumCollisionTerrainHeight": 15000
+      }
+    },
+    "control": {
+      "homeButton": false,
+      "baseLayerPicker": false,
+      "sceneModePicker": false,
+      "vrButton": false,
+      "fullscreenButton": false,
+      "navigationHelpButton": false,
+      "animation": false,
+      "timeline": false,
+      "infoBox": false,
+      "geocoder": "gaode",
+      "geocoderConfig": {
+        "key": [
+          "3ac9e46e356af2f1fe63f6d2bceceb27"
+        ]
+      },
+      "selectionIndicator": false,
+      "contextmenu": {
+        "hasDefault": true
+      },
+      "mouseDownView": true,
+      "zoom": false,
+      "distanceLegend": {
+        "left": "100px",
+        "bottom": "2px"
+      },
+      "locationBar": {
+        "fps": true,
+        "crs": "EPSG:4326",
+        "crsDecimal": 0,
+        "template": "<div>经度:{lng}</div> <div>纬度:{lat}</div> <div class='hide1000'>横{crsx}  纵{crsy}</div> <div>海拔：{alt}米</div> <div class='hide700'>层级：{level}</div><div>方向：{heading}°</div> <div>俯仰角：{pitch}°</div><div class='hide700'>视高：{cameraHeight}米</div>"
+      }
+    },
+    "templateValues": {
+      "dataServer": "//data.mars3d.cn",
+      "gltfServerUrl": "//data.mars3d.cn/gltf"
+    },
+    "terrain": {
+      "url": "//data.mars3d.cn/terrain",
+      "show": false
+    },
+    "basemaps": [
+      {
+        "id": 10,
+        "name": "底图切换",
+        "type": "group",
+        "zIndex":1
+      },
+      {
+        "pid": 10,
+        "name": "黑色底图",
+        "icon": "img/basemaps/bd-c-midnight.png",
+        "type": "tencent",
+        "layer": "custom",
+        "style": "4",
+        "credit": null,
+        "zIndex": 1
+      },
+      
+      {
+        "pid": 10,
+        "name": "腾讯电子",
+        "icon": "img/basemaps/gaode_vec.png",
+        "type": "tencent",
+        "layer": "vec",
+        "credit": null,
+        "zIndex": 1
+      },
+      {
+        "pid": 10,
+        "name": "高德电子",
+        "type": "gaode",
+        "icon": "/img/basemaps/gaode_vec.png",
+        "layer": "vec",
+        "zIndex": 1
+      },
+      {
+        "pid": 10,
+        "name": "ArcGIS影像",
+        "type": "arcgis",
+        "icon": "/img/basemaps/arcgis_img.png",
+        "layer": "img_d",
+        "zIndex": 1
+      },
+      {
+        "pid": 10,
+        "name": "天地图影像",
+        "icon": "/img/basemaps/gaode_vec.png",
+        "type": "group",
+        "layers": [
+          {
+            "name": "底图",
+            "type": "tdt",
+            "layer": "img_d",
+            "key": [
+              "88f43917129aff96f871ac3fed279d7d"
+            ]
+          }
+        ],
+        "zIndex": 0,
+        "show": true
+      },
+      {
+        "pid": 10,
+        "name": "天地图电子",
+        "icon": "/img/basemaps/gaode_vec.png",
+        "type": "group",
+        "layers": [
+          {
+            "name": "底图",
+            "type": "tdt",
+            "layer": "vec_d",
+            "key": [
+              "88f43917129aff96f871ac3fed279d7d"
+            ]
+          },
+          {
+            "name": "注记",
+            "type": "tdt",
+            "layer": "vec_z",
+            "key": [
+              "88f43917129aff96f871ac3fed279d7d"
+            ]
+          }
+        ],
+        "zIndex": 1
+      },
+      {
+        "pid": 10,
+        "name": "ArcGIS影像",
+        "type": "xyz",
+        "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+        "enablePickFeatures": false,
+        "zIndex": 1,
+        "show": false
+      },
+      {
+        "pid": 10,
+        "name": "蓝色底图",
+        "icon": "img/basemaps/gaode_vec.png",
+        "type": "xyz",
+        "url": "https://map.geoq.cn/arcgis/rest/services/ChinaOnlineStreetPurplishBlue/MapServer/tile/{z}/{y}/{x}",
+        "chinaCRS": "GCJ02",
+        "enablePickFeatures": false
+      },
+      {
+        "id": 8,
+        "name": "样地区域",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_combustible_msg",
+        "parameters": {
+          "transparent": true,
+          "SRS": "EPSG:4490",
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "id": "gfz",
+        "name": "管护站",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_000chongqing_guanhuzhan",
+        "parameters": {
+          "transparent": true,
+          "SRS": "EPSG:4490",
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "id": 12,
+        "name": "实验区域",
+        "type": "group"
+      },
+      {
+        "pid": 12,
+        "name": "气象监测点",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_qx_station",
+        "parameters": {
+          "transparent": true,
+          "SRS": "EPSG:4490",
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 12,
+        "name": "气象监测边界",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_qxstation_boundary",
+        "parameters": {
+          "transparent": true,
+          "SRS": "EPSG:4490",
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "id": 11,
+        "name": "可燃物区划",
+        "type": "group"
+      },
+      {
+        "pid": 11,
+        "name": "北碚区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_beibei_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 11,
+        "name": "大渡口区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_dadukou_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 11,
+        "name": "江北区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_jiangbei_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 11,
+        "name": "九龙坡区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_jiulongpo_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 11,
+        "name": "南岸区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_nanan_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 11,
+        "name": "沙坪坝区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_shapingba_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      },
+      {
+        "pid": 11,
+        "name": "渝北区",
+        "type": "wms",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/wms",
+        "layers": "fph:gis_yubei_lindixiaoban",
+        "parameters": {
+          "SRS": "EPSG:4490",
+          "transparent": true,
+          "format": "image/png"
+        },
+        "getCapabilities": false,
+        "zIndex": 18,
+        "popup": "all",
+        "noCenter": true
+      }
+    ],
+    "layers":[
+      {
+        "pid": 10,
+        "name": "底图",
+        "type": "wmts",
+        "url": "http://58.144.147.215:90/geoservers/geoserver/fph/gwc/service/wmts",
+        "layer": "fph:0000village",
+        "tileMatrixLabels": [
+          "EPSG:4326:0",
+          "EPSG:4326:1",
+          "EPSG:4326:2",
+          "EPSG:4326:3",
+          "EPSG:4326:4",
+          "EPSG:4326:5",
+          "EPSG:4326:6",
+          "EPSG:4326:7",
+          "EPSG:4326:8",
+          "EPSG:4326:9",
+          "EPSG:4326:10",
+          "EPSG:4326:11",
+          "EPSG:4326:12",
+          "EPSG:4326:13",
+          "EPSG:4326:14",
+          "EPSG:4326:15",
+          "EPSG:4326:16",
+          "EPSG:4326:17",
+          "EPSG:4326:18",
+          "EPSG:4326:19",
+          "EPSG:4326:20",
+          "EPSG:4326:21"
+        ],
+        "tileMatrixSetID": "EPSG:4326",
+        "tileMatrixSet": "EPSG:4326",
+        "tileMatrixBefore": false,
+        "style": "",
+        "format": "image/vnd.jpeg-png8",
+        "rectangle": {
+          "xmin": 105.28641075000007,
+          "xmax": 110.19485434900008,
+          "ymin": 28.16365806700003,
+          "ymax": 32.20344234800007
+        },
+        "tileWidth":256,
+        "tileHeight":256,
+        "zIndex": 500,
+        "popup": "all",
+        "noCenter": true,
+        "crs":"EPSG:4326",
+        "show": true
+      }
+    ]
+  }
+}
